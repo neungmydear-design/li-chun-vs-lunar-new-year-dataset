@@ -1,0 +1,107 @@
+year,lunar_new_year_date,li_chun_date,li_chun_time_utc8,day_difference_lny_minus_lichun,which_comes_first,year_pillar_chinese,stem_element,zodiac_animal,previous_zodiac_animal,mismatch_window_days
+1925,1925-01-24,1925-02-04,15:36 CST,-11,Lunar New Year first,乙丑,Yin Wood,Ox,Rat,11
+1926,1926-02-13,1926-02-04,21:38 CST,9,Li Chun first,丙寅,Yang Fire,Tiger,Ox,9
+1927,1927-02-02,1927-02-05,03:30 CST,-3,Lunar New Year first,丁卯,Yin Fire,Rabbit,Tiger,3
+1928,1928-01-23,1928-02-05,09:16 CST,-13,Lunar New Year first,戊辰,Yang Earth,Dragon,Rabbit,13
+1929,1929-02-10,1929-02-04,15:08 CST,6,Li Chun first,己巳,Yin Earth,Snake,Dragon,6
+1930,1930-01-30,1930-02-04,20:51 CST,-5,Lunar New Year first,庚午,Yang Metal,Horse,Snake,5
+1931,1931-02-17,1931-02-05,02:40 CST,12,Li Chun first,辛未,Yin Metal,Goat,Horse,12
+1932,1932-02-06,1932-02-05,08:29 CST,1,Li Chun first,壬申,Yang Water,Monkey,Goat,1
+1933,1933-01-26,1933-02-04,14:09 CST,-9,Lunar New Year first,癸酉,Yin Water,Rooster,Monkey,9
+1934,1934-02-14,1934-02-04,20:03 CST,10,Li Chun first,甲戌,Yang Wood,Dog,Rooster,10
+1935,1935-02-04,1935-02-05,01:48 CST,-1,Lunar New Year first,乙亥,Yin Wood,Pig,Dog,1
+1936,1936-01-24,1936-02-05,07:29 CST,-12,Lunar New Year first,丙子,Yang Fire,Rat,Pig,12
+1937,1937-02-11,1937-02-04,13:25 CST,7,Li Chun first,丁丑,Yin Fire,Ox,Rat,7
+1938,1938-01-31,1938-02-04,19:14 CST,-4,Lunar New Year first,戊寅,Yang Earth,Tiger,Ox,4
+1939,1939-02-19,1939-02-05,01:10 CST,14,Li Chun first,己卯,Yin Earth,Rabbit,Tiger,14
+1940,1940-02-08,1940-02-05,07:07 CST,3,Li Chun first,庚辰,Yang Metal,Dragon,Rabbit,3
+1941,1941-01-27,1941-02-04,12:49 CST,-8,Lunar New Year first,辛巳,Yin Metal,Snake,Dragon,8
+1942,1942-02-15,1942-02-04,18:48 CST,11,Li Chun first,壬午,Yang Water,Horse,Snake,11
+1943,1943-02-05,1943-02-05,00:40 CST,0,Same day,癸未,Yin Water,Goat,Horse,0
+1944,1944-01-25,1944-02-05,06:22 CST,-11,Lunar New Year first,甲申,Yang Wood,Monkey,Goat,11
+1945,1945-02-13,1945-02-04,12:19 CST,9,Li Chun first,乙酉,Yin Wood,Rooster,Monkey,9
+1946,1946-02-02,1946-02-04,18:03 CST,-2,Lunar New Year first,丙戌,Yang Fire,Dog,Rooster,2
+1947,1947-01-22,1947-02-04,23:50 CST,-13,Lunar New Year first,丁亥,Yin Fire,Pig,Dog,13
+1948,1948-02-10,1948-02-05,05:42 CST,5,Li Chun first,戊子,Yang Earth,Rat,Pig,5
+1949,1949-01-29,1949-02-04,11:22 CST,-6,Lunar New Year first,己丑,Yin Earth,Ox,Rat,6
+1950,1950-02-17,1950-02-04,17:20 CST,13,Li Chun first,庚寅,Yang Metal,Tiger,Ox,13
+1951,1951-02-06,1951-02-04,23:13 CST,2,Li Chun first,辛卯,Yin Metal,Rabbit,Tiger,2
+1952,1952-01-27,1952-02-05,04:52 CST,-9,Lunar New Year first,壬辰,Yang Water,Dragon,Rabbit,9
+1953,1953-02-14,1953-02-04,10:45 CST,10,Li Chun first,癸巳,Yin Water,Snake,Dragon,10
+1954,1954-02-03,1954-02-04,16:30 CST,-1,Lunar New Year first,甲午,Yang Wood,Horse,Snake,1
+1955,1955-01-24,1955-02-04,22:17 CST,-11,Lunar New Year first,乙未,Yin Wood,Goat,Horse,11
+1956,1956-02-12,1956-02-05,04:11 CST,7,Li Chun first,丙申,Yang Fire,Monkey,Goat,7
+1957,1957-01-31,1957-02-04,09:54 CST,-4,Lunar New Year first,丁酉,Yin Fire,Rooster,Monkey,4
+1958,1958-02-18,1958-02-04,15:49 CST,14,Li Chun first,戊戌,Yang Earth,Dog,Rooster,14
+1959,1959-02-08,1959-02-04,21:42 CST,4,Li Chun first,己亥,Yin Earth,Pig,Dog,4
+1960,1960-01-28,1960-02-05,03:23 CST,-8,Lunar New Year first,庚子,Yang Metal,Rat,Pig,8
+1961,1961-02-15,1961-02-04,09:22 CST,11,Li Chun first,辛丑,Yin Metal,Ox,Rat,11
+1962,1962-02-05,1962-02-04,15:17 CST,1,Li Chun first,壬寅,Yang Water,Tiger,Ox,1
+1963,1963-01-25,1963-02-04,21:07 CST,-10,Lunar New Year first,癸卯,Yin Water,Rabbit,Tiger,10
+1964,1964-02-13,1964-02-05,03:04 CST,8,Li Chun first,甲辰,Yang Wood,Dragon,Rabbit,8
+1965,1965-02-02,1965-02-04,08:46 CST,-2,Lunar New Year first,乙巳,Yin Wood,Snake,Dragon,2
+1966,1966-01-21,1966-02-04,14:37 CST,-14,Lunar New Year first,丙午,Yang Fire,Horse,Snake,14
+1967,1967-02-09,1967-02-04,20:30 CST,5,Li Chun first,丁未,Yin Fire,Goat,Horse,5
+1968,1968-01-30,1968-02-05,02:07 CST,-6,Lunar New Year first,戊申,Yang Earth,Monkey,Goat,6
+1969,1969-02-17,1969-02-04,07:58 CST,13,Li Chun first,己酉,Yin Earth,Rooster,Monkey,13
+1970,1970-02-06,1970-02-04,13:45 CST,2,Li Chun first,庚戌,Yang Metal,Dog,Rooster,2
+1971,1971-01-27,1971-02-04,19:25 CST,-8,Lunar New Year first,辛亥,Yin Metal,Pig,Dog,8
+1972,1972-02-15,1972-02-05,01:20 CST,10,Li Chun first,壬子,Yang Water,Rat,Pig,10
+1973,1973-02-03,1973-02-04,07:04 CST,-1,Lunar New Year first,癸丑,Yin Water,Ox,Rat,1
+1974,1974-01-23,1974-02-04,13:00 CST,-12,Lunar New Year first,甲寅,Yang Wood,Tiger,Ox,12
+1975,1975-02-11,1975-02-04,18:59 CST,7,Li Chun first,乙卯,Yin Wood,Rabbit,Tiger,7
+1976,1976-01-31,1976-02-05,00:39 CST,-5,Lunar New Year first,丙辰,Yang Fire,Dragon,Rabbit,5
+1977,1977-02-18,1977-02-04,06:33 CST,14,Li Chun first,丁巳,Yin Fire,Snake,Dragon,14
+1978,1978-02-07,1978-02-04,12:26 CST,3,Li Chun first,戊午,Yang Earth,Horse,Snake,3
+1979,1979-01-28,1979-02-04,18:12 CST,-7,Lunar New Year first,己未,Yin Earth,Goat,Horse,7
+1980,1980-02-16,1980-02-05,00:09 CST,11,Li Chun first,庚申,Yang Metal,Monkey,Goat,11
+1981,1981-02-05,1981-02-04,05:55 CST,1,Li Chun first,辛酉,Yin Metal,Rooster,Monkey,1
+1982,1982-01-25,1982-02-04,11:45 CST,-10,Lunar New Year first,壬戌,Yang Water,Dog,Rooster,10
+1983,1983-02-13,1983-02-04,17:39 CST,9,Li Chun first,癸亥,Yin Water,Pig,Dog,9
+1984,1984-02-02,1984-02-04,23:18 CST,-2,Lunar New Year first,甲子,Yang Wood,Rat,Pig,2
+1985,1985-02-20,1985-02-04,05:11 CST,16,Li Chun first,乙丑,Yin Wood,Ox,Rat,16
+1986,1986-02-09,1986-02-04,11:07 CST,5,Li Chun first,丙寅,Yang Fire,Tiger,Ox,5
+1987,1987-01-29,1987-02-04,16:51 CST,-6,Lunar New Year first,丁卯,Yin Fire,Rabbit,Tiger,6
+1988,1988-02-17,1988-02-04,22:42 CST,13,Li Chun first,戊辰,Yang Earth,Dragon,Rabbit,13
+1989,1989-02-06,1989-02-04,04:27 CST,2,Li Chun first,己巳,Yin Earth,Snake,Dragon,2
+1990,1990-01-27,1990-02-04,10:14 CST,-8,Lunar New Year first,庚午,Yang Metal,Horse,Snake,8
+1991,1991-02-15,1991-02-04,16:08 CST,11,Li Chun first,辛未,Yin Metal,Goat,Horse,11
+1992,1992-02-04,1992-02-04,21:48 CST,0,Same day,壬申,Yang Water,Monkey,Goat,0
+1993,1993-01-23,1993-02-04,03:37 CST,-12,Lunar New Year first,癸酉,Yin Water,Rooster,Monkey,12
+1994,1994-02-10,1994-02-04,09:30 CST,6,Li Chun first,甲戌,Yang Wood,Dog,Rooster,6
+1995,1995-01-31,1995-02-04,15:12 CST,-4,Lunar New Year first,乙亥,Yin Wood,Pig,Dog,4
+1996,1996-02-19,1996-02-04,21:07 CST,15,Li Chun first,丙子,Yang Fire,Rat,Pig,15
+1997,1997-02-07,1997-02-04,03:01 CST,3,Li Chun first,丁丑,Yin Fire,Ox,Rat,3
+1998,1998-01-28,1998-02-04,08:56 CST,-7,Lunar New Year first,戊寅,Yang Earth,Tiger,Ox,7
+1999,1999-02-16,1999-02-04,14:57 CST,12,Li Chun first,己卯,Yin Earth,Rabbit,Tiger,12
+2000,2000-02-05,2000-02-04,20:40 CST,1,Li Chun first,庚辰,Yang Metal,Dragon,Rabbit,1
+2001,2001-01-24,2001-02-04,02:28 CST,-11,Lunar New Year first,辛巳,Yin Metal,Snake,Dragon,11
+2002,2002-02-12,2002-02-04,08:24 CST,8,Li Chun first,壬午,Yang Water,Horse,Snake,8
+2003,2003-02-01,2003-02-04,14:05 CST,-3,Lunar New Year first,癸未,Yin Water,Goat,Horse,3
+2004,2004-01-22,2004-02-04,19:56 CST,-13,Lunar New Year first,甲申,Yang Wood,Monkey,Goat,13
+2005,2005-02-09,2005-02-04,01:43 CST,5,Li Chun first,乙酉,Yin Wood,Rooster,Monkey,5
+2006,2006-01-29,2006-02-04,07:27 CST,-6,Lunar New Year first,丙戌,Yang Fire,Dog,Rooster,6
+2007,2007-02-18,2007-02-04,13:18 CST,14,Li Chun first,丁亥,Yin Fire,Pig,Dog,14
+2008,2008-02-07,2008-02-04,19:00 CST,3,Li Chun first,戊子,Yang Earth,Rat,Pig,3
+2009,2009-01-26,2009-02-04,00:49 CST,-9,Lunar New Year first,己丑,Yin Earth,Ox,Rat,9
+2010,2010-02-14,2010-02-04,06:47 CST,10,Li Chun first,庚寅,Yang Metal,Tiger,Ox,10
+2011,2011-02-03,2011-02-04,12:32 CST,-1,Lunar New Year first,辛卯,Yin Metal,Rabbit,Tiger,1
+2012,2012-01-23,2012-02-04,18:22 CST,-12,Lunar New Year first,壬辰,Yang Water,Dragon,Rabbit,12
+2013,2013-02-10,2013-02-04,00:13 CST,6,Li Chun first,癸巳,Yin Water,Snake,Dragon,6
+2014,2014-01-31,2014-02-04,06:03 CST,-4,Lunar New Year first,甲午,Yang Wood,Horse,Snake,4
+2015,2015-02-19,2015-02-04,11:58 CST,15,Li Chun first,乙未,Yin Wood,Goat,Horse,15
+2016,2016-02-08,2016-02-04,17:46 CST,4,Li Chun first,丙申,Yang Fire,Monkey,Goat,4
+2017,2017-01-28,2017-02-03,23:34 CST,-6,Lunar New Year first,丁酉,Yin Fire,Rooster,Monkey,6
+2018,2018-02-16,2018-02-04,05:28 CST,12,Li Chun first,戊戌,Yang Earth,Dog,Rooster,12
+2019,2019-02-05,2019-02-04,11:14 CST,1,Li Chun first,己亥,Yin Earth,Pig,Dog,1
+2020,2020-01-25,2020-02-04,17:03 CST,-10,Lunar New Year first,庚子,Yang Metal,Rat,Pig,10
+2021,2021-02-12,2021-02-03,22:58 CST,9,Li Chun first,辛丑,Yin Metal,Ox,Rat,9
+2022,2022-02-01,2022-02-04,04:50 CST,-3,Lunar New Year first,壬寅,Yang Water,Tiger,Ox,3
+2023,2023-01-22,2023-02-04,10:42 CST,-13,Lunar New Year first,癸卯,Yin Water,Rabbit,Tiger,13
+2024,2024-02-10,2024-02-04,16:27 CST,6,Li Chun first,甲辰,Yang Wood,Dragon,Rabbit,6
+2025,2025-01-29,2025-02-03,22:10 CST,-5,Lunar New Year first,乙巳,Yin Wood,Snake,Dragon,5
+2026,2026-02-17,2026-02-04,04:02 CST,13,Li Chun first,丙午,Yang Fire,Horse,Snake,13
+2027,2027-02-06,2027-02-04,09:46 CST,2,Li Chun first,丁未,Yin Fire,Goat,Horse,2
+2028,2028-01-26,2028-02-04,15:31 CST,-9,Lunar New Year first,戊申,Yang Earth,Monkey,Goat,9
+2029,2029-02-13,2029-02-03,21:20 CST,10,Li Chun first,己酉,Yin Earth,Rooster,Monkey,10
+2030,2030-02-03,2030-02-04,03:08 CST,-1,Lunar New Year first,庚戌,Yang Metal,Dog,Rooster,1
